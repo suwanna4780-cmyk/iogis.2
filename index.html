@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CHILL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Mono&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --red: #00bfff;
+      --ink: #141414;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; }
+    body {
+      background: var(--red);
+      color: var(--ink);
+      font-family: "Space Mono", ui-monospace, monospace;
+      font-size: clamp(11px, 1.1vw, 14px);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .poster {
+      min-height: 100%;
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+      padding: clamp(16px, 3vw, 40px);
+    }
+    .top {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      gap: 1rem;
+    }
+    .top span:nth-child(2) { text-align: center; }
+    .top span:nth-child(3) { text-align: right; }
+
+    .stage {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 4vh 0;
+    }
+    .wordmark {
+      position: relative;
+      font-family: "Anton", Impact, "Arial Narrow Bold", sans-serif;
+      font-size: clamp(120px, 31vw, 520px);
+      line-height: 0.8;
+      letter-spacing: -0.015em;
+      text-transform: uppercase;
+      user-select: none;
+    }
+    .wordmark sup {
+      position: absolute;
+      top: 0.02em;
+      right: -0.18em;
+      font-family: "Space Mono", monospace;
+      font-size: clamp(11px, 1.6vw, 22px);
+      letter-spacing: 0;
+      line-height: 1;
+    }
+
+    .bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.85);
+      padding-top: 1rem;
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    a { color: inherit; text-decoration: none; }
+    a:hover, a:focus-visible { text-decoration: underline; outline: none; }
+
+    @media (max-width: 520px) {
+      .top { grid-template-columns: 1fr 1fr; }
+      .top span:nth-child(2) { text-align: right; }
+      .top span:nth-child(3) { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="poster">
+    <header class="top">
+      <span>Chill</span>
+      <span>Music Industry</span>
+      <span>USA</span>
+    </header>
+
+    <section class="stage">
+      <h1 class="wordmark">aon<sup>TM</sup></h1>
+    </section>
+
+    <footer class="bottom">
+      <span>Type08</span>
+      <span>Original Wordmark</span>
+    </footer>
+  </main>
+</body>
+</html>
