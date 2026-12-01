@@ -1,9 +1,13 @@
-import { defineConfig } from 'vite'
 
-// https://vite.dev/config/
+import { defineConfig } from 'vite'
+import tailwindcss from '@tailwindcss/vite'
+
 export default defineConfig({
-  devtools: {
-    // Remove this `apply` property to enable devtools for build as well
-    apply: 'serve',
-  },
+  plugins: [
+    tailwindcss(),
+  ],
+  server: {
+    port: 5175,
+    strictPort: true
+  }
 })
